@@ -1,113 +1,113 @@
 import {
   Bath,
   Scissors,
-  HeartPulse,
   Bone,
+  Package,
 } from "lucide-react";
 
 export const heroData = {
-  badge: "Atendimento com cuidado, segurança e organização",
-  title: "Um site bonito já faz o cliente confiar antes mesmo do WhatsApp.",
+  badge: "Rações, acessórios e banho e tosa no mesmo lugar",
+  title: "Sua loja pet de bairro com praticidade, variedade e atendimento rápido.",
   description:
-    "Estrutura pensada para pet shops que querem mostrar serviços, passar credibilidade e facilitar o agendamento de forma simples.",
+    "Um modelo ideal para casas de ração e lojas pet que querem mostrar produtos, serviços e facilitar o contato pelo WhatsApp.",
   image:
-    "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1400&q=80",
+    "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1400&q=80",
   imageTitle:
-    "Estrutura visual que transmite cuidado logo na primeira impressão.",
+    "Estrutura simples e profissional para vender mais no atendimento local.",
   imageText:
-    "O objetivo aqui não é só beleza. É ajudar o cliente a confiar e clicar.",
+    "O foco aqui é mostrar confiança, conveniência e facilitar o contato rápido.",
 };
 
 export const stats = [
-  { value: "500+", label: "pets atendidos" },
-  { value: "4.9/5", label: "avaliação média" },
-  { value: "Seg–Sáb", label: "atendimento local" },
+  { value: "Ração e acessórios", label: "para o dia a dia do pet" },
+  { value: "Banho e tosa", label: "com agendamento fácil" },
+  { value: "Atendimento rápido", label: "direto no WhatsApp" },
 ];
 
 export const services = [
   {
+    icon: Bone,
+    title: "Rações e petiscos",
+    text: "Opções para diferentes portes, idades e rotinas do pet.",
+  },
+  {
+    icon: Package,
+    title: "Acessórios e higiene",
+    text: "Itens úteis para o dia a dia do tutor em um só lugar.",
+  },
+  {
     icon: Bath,
     title: "Banho e secagem",
-    text: "Higiene cuidadosa com produtos adequados e atenção ao conforto do pet.",
+    text: "Atendimento com cuidado, organização e praticidade.",
   },
   {
     icon: Scissors,
-    title: "Tosa higiênica e completa",
-    text: "Acabamento limpo, seguro e adaptado ao perfil de cada animal.",
-  },
-  {
-    icon: Bone,
-    title: "Loja pet",
-    text: "Rações, acessórios e itens de higiene para a rotina do tutor.",
-  },
-  {
-    icon: HeartPulse,
-    title: "Cuidado e confiança",
-    text: "Atendimento pensado para gerar tranquilidade desde a primeira visita.",
+    title: "Tosa higiênica",
+    text: "Serviço pensado para manter o pet limpo e bem cuidado.",
   },
 ];
 
 export const structureData = {
-  title: "O cliente não compra só o serviço. Compra confiança.",
-  text: "Quando o site parece organizado, bonito e profissional, a chance de contato sobe. Isso é percepção. E percepção vende.",
+  title: "Quem compra aqui quer praticidade, confiança e atendimento fácil.",
+  text: "Esse tipo de negócio vende conveniência local. O site precisa mostrar variedade, serviço e um caminho curto até o WhatsApp.",
   highlights: [
-    "Horário marcado",
-    "Equipe preparada",
-    "Ambiente limpo",
-    "Contato rápido no WhatsApp",
+    "Loja pet de bairro",
+    "Atendimento rápido no WhatsApp",
+    "Rações, acessórios e higiene",
+    "Banho e tosa com agendamento",
   ],
   cards: [
     {
-      title: "Ambiente agradável",
-      text: "Design limpo melhora a percepção de higiene, organização e cuidado.",
+      title: "Variedade de produtos",
+      text: "A loja precisa mostrar que resolve o básico do dia a dia do tutor.",
     },
     {
-      title: "Contato direto",
-      text: "O cliente precisa chegar rápido no WhatsApp, sem fricção.",
+      title: "Contato rápido",
+      text: "O cliente quer perguntar preço, disponibilidade e horário sem complicação.",
     },
     {
-      title: "Agendamento simples",
-      text: "Menos barreira para contato significa mais chance de fechamento.",
+      title: "Serviço agregado",
+      text: "Banho e tosa aumentam valor percebido e frequência de retorno.",
     },
     {
-      title: "Mais credibilidade",
-      text: "Visual forte ajuda o negócio a parecer sério antes da conversa.",
+      title: "Presença local forte",
+      text: "Um site organizado faz a loja parecer mais séria e fácil de escolher.",
     },
   ],
 };
 
 export const gallery = [
-  "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1583512603806-077998240c7a?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1516750105099-4b8a83e217ee?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=1200&q=80",
 ];
 
 export const testimonials = [
   {
-    name: "Mariana S.",
-    text: "Meu cachorro saiu calmo, cheiroso e muito bem cuidado. Passa confiança.",
+    name: "Fernanda M.",
+    text: "Consigo comprar ração e já deixar o banho agendado. Muito prático.",
   },
   {
-    name: "Carlos R.",
-    text: "Agendamento fácil, atendimento organizado e resultado muito bom.",
+    name: "Ricardo P.",
+    text: "Atendimento rápido e loja organizada. Resolve tudo pelo WhatsApp.",
   },
   {
-    name: "Patrícia L.",
-    text: "Foi a primeira vez e gostei bastante. Estrutura bonita e atendimento atencioso.",
+    name: "Juliana T.",
+    text: "Boa variedade e serviço confiável. Ficou muito mais fácil pedir e agendar.",
   },
 ];
 
 export const ctaData = {
-  badge: "Agendamento rápido",
-  title: "Um site bonito só funciona se fizer o cliente agir.",
-  text: "Estrutura boa, visual forte e botão de WhatsApp fácil de encontrar.",
+  badge: "Atendimento rápido",
+  title: "Sua próxima venda pode começar com um clique no WhatsApp.",
+  text: "Mostre produtos, serviços e facilite o contato para pedidos, dúvidas e agendamentos.",
 };
 
 export const contactData = {
-  title: "Informações da unidade",
-  text: "Esse bloco precisa passar sensação de negócio real, local e acessível.",
-  mapTitle: "Mapa e localização",
+  title: "Informações da loja",
+  text: "Esse bloco precisa passar sensação de negócio real, acessível e fácil de encontrar.",
+  mapTitle: "Localização da loja",
   mapText:
-    "Para a demo, esse bloco já funciona visualmente. Depois você troca por mapa real ou embed do Google Maps.",
+    "Depois você troca esse bloco por mapa real ou embed do Google Maps.",
 };

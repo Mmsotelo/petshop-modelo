@@ -34,7 +34,7 @@ export default function Navbar() {
               rel="noreferrer"
               className="hidden sm:inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700"
             >
-              Agendar
+              Chamar no whatsapp
             </a>
 
             <button
@@ -63,7 +63,7 @@ export default function Navbar() {
                   rel="noreferrer"
                   className="mt-2 inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white"
                 >
-                  Agendar pelo WhatsApp
+                  Chamar no WhatsApp
                 </a>
               </nav>
             </div>

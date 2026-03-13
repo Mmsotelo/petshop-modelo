@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
-import { gallery } from "../data/siteData";
+import { currentVariant } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -12,6 +12,8 @@ const fadeUp = {
 };
 
 export default function Gallery() {
+  const gallery = currentVariant.gallery;
+
   return (
     <section id="galeria" className="bg-emerald-50/50 py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -39,7 +41,7 @@ export default function Gallery() {
           >
             <img
               src={gallery[0]}
-              alt="Galeria pet 1"
+              alt="Galeria principal"
               className="h-[260px] w-full object-cover transition duration-500 hover:scale-105 sm:h-[320px] md:h-[420px]"
             />
           </motion.div>
@@ -57,7 +59,7 @@ export default function Gallery() {
               >
                 <img
                   src={src}
-                  alt={`Galeria pet ${index + 2}`}
+                  alt={`Galeria ${index + 2}`}
                   className="h-[180px] w-full object-cover transition duration-500 hover:scale-105 md:h-[130px]"
                 />
               </motion.div>

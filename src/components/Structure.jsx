@@ -1,8 +1,7 @@
 import { motion } from "framer-motion";
 import { MessageCircle, Clock3, ShieldCheck, PawPrint, Check } from "lucide-react";
 import SectionHeading from "./SectionHeading";
-import { structureData } from "../data/siteData";
-import { whatsappLink } from "../config/theme";
+import { currentVariant, whatsappLink } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -16,8 +15,10 @@ const fadeUp = {
 const icons = [PawPrint, MessageCircle, Clock3, ShieldCheck];
 
 export default function Structure() {
+  const structureData = currentVariant.structure;
+
   return (
-    <section id="estrutura" className="bg-slate-950 py-20 md:py-24 text-white">
+    <section id="estrutura" className="bg-slate-900 py-20 md:py-24 text-white">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <motion.div
@@ -51,7 +52,7 @@ export default function Structure() {
               rel="noreferrer"
               className="mt-8 inline-flex items-center justify-center rounded-full bg-emerald-500 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-emerald-400"
             >
-              Falar no WhatsApp
+              Pedir informações
             </a>
           </motion.div>
 

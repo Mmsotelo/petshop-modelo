@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { ChevronRight } from "lucide-react";
-import { whatsappLink } from "../config/theme";
-import { ctaData } from "../data/siteData";
+import { currentVariant, whatsappLink } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -13,6 +12,8 @@ const fadeUp = {
 };
 
 export default function CTA() {
+  const ctaData = currentVariant.cta;
+
   return (
     <section className="py-20 md:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -45,7 +46,7 @@ export default function CTA() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800"
               >
-                Quero agendar
+                Chamar agora
                 <ChevronRight size={18} className="ml-1" />
               </a>
 
@@ -53,7 +54,7 @@ export default function CTA() {
                 href="#contato"
                 className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15"
               >
-                Ver contato
+                Ver informações
               </a>
             </div>
           </div>

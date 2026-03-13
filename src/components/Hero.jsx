@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { ShieldCheck, Star } from "lucide-react";
-import { whatsappLink } from "../config/theme";
-import { heroData, stats } from "../data/siteData";
+import { currentVariant, whatsappLink } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -13,6 +12,9 @@ const fadeUp = {
 };
 
 export default function Hero() {
+  const heroData = currentVariant.hero;
+  const stats = currentVariant.stats;
+
   return (
     <section
       id="inicio"
@@ -46,14 +48,14 @@ export default function Hero() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800"
               >
-                Agendar pelo WhatsApp
+                Chamar no WhatsApp
               </a>
 
               <a
                 href="#servicos"
                 className="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white px-6 py-3.5 text-sm font-semibold text-slate-900 transition hover:bg-slate-50"
               >
-                Ver estrutura
+                Ver produtos e serviços
               </a>
             </div>
 
@@ -63,7 +65,7 @@ export default function Hero() {
                   key={item.label}
                   className="rounded-3xl border border-black/5 bg-white p-5 shadow-sm"
                 >
-                  <div className="text-2xl font-bold text-slate-900">{item.value}</div>
+                  <div className="text-lg font-bold text-slate-900">{item.value}</div>
                   <div className="mt-1 text-sm text-slate-500">{item.label}</div>
                 </div>
               ))}
@@ -83,7 +85,7 @@ export default function Hero() {
             <div className="relative overflow-hidden rounded-[32px] border border-black/5 bg-white p-3 shadow-xl shadow-slate-900/5">
               <img
                 src={heroData.image}
-                alt="Pet shop moderno"
+                alt="Hero do site"
                 className="h-[340px] w-full rounded-[26px] object-cover sm:h-[420px] md:h-[500px]"
               />
 

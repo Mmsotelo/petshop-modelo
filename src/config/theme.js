@@ -1,10 +1,21 @@
+import { variants } from "../data/variants";
+
+export const activeVariant = "classicPetShop";
+// outras opções:
+// "racaoBanho"
+// "classicPetShop"
+
+const baseWhatsappNumber = "5518996627977";
+
+export const currentVariant = variants[activeVariant];
+
 export const theme = {
-  brandName: "PetCare",
-  whatsappNumber: "5511999999999",
-  whatsappText: "Olá! Quero saber mais sobre os serviços do pet shop.",
-  instagram: "@petcare.exemplo",
-  address: "Rua Exemplo, 123 — Centro — Sua Cidade",
-  hours: "Segunda a sábado, das 9h às 18h",
+  brandName: currentVariant.theme.brandName,
+  whatsappNumber: baseWhatsappNumber,
+  whatsappText: currentVariant.theme.whatsappText,
+  instagram: currentVariant.theme.instagram,
+  address: currentVariant.theme.address,
+  hours: currentVariant.theme.hours,
 
   colors: {
     pageBg: "bg-[#fcfcfa]",
@@ -13,7 +24,7 @@ export const theme = {
     primaryHover: "hover:bg-emerald-700",
     primarySoft: "bg-emerald-50",
     primaryText: "text-emerald-600",
-    dark: "bg-slate-950",
+    dark: "bg-slate-900",
     darkTextSoft: "text-white/70",
   },
 };

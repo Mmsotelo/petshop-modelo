@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
-import { services } from "../data/siteData";
+import { currentVariant } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -12,6 +12,8 @@ const fadeUp = {
 };
 
 export default function Services() {
+  const services = currentVariant.services;
+
   return (
     <section id="servicos" className="py-20 md:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">

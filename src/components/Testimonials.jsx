@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Star } from "lucide-react";
 import SectionHeading from "./SectionHeading";
-import { testimonials } from "../data/siteData";
+import { currentVariant } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -13,6 +13,8 @@ const fadeUp = {
 };
 
 export default function Testimonials() {
+  const testimonials = currentVariant.testimonials;
+
   return (
     <section id="depoimentos" className="py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">

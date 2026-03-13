@@ -1,8 +1,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Clock3, Phone, Instagram } from "lucide-react";
 import SectionHeading from "./SectionHeading";
-import { theme, whatsappLink } from "../config/theme";
-import { contactData } from "../data/siteData";
+import { theme, whatsappLink, currentVariant } from "../config/theme";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -14,6 +13,8 @@ const fadeUp = {
 };
 
 export default function Contact() {
+  const contactData = currentVariant.contact;
+
   return (
     <section id="contato" className="pb-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">

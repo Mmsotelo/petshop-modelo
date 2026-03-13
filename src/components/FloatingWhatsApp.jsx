@@ -7,7 +7,7 @@ export default function FloatingWhatsApp() {
       href={whatsappLink}
       target="_blank"
       rel="noreferrer"
-      aria-label="Falar no WhatsApp"
+      aria-label="Chamar no WhatsApp"
       className="fixed right-4 bottom-4 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-900/20 transition hover:scale-105 hover:bg-emerald-600 sm:right-5 sm:bottom-5"
     >
       <MessageCircle size={26} />
