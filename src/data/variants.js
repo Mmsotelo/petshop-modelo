@@ -13,82 +13,94 @@ export const variants = {
       whatsappText: "Olá! Quero saber mais sobre os serviços do pet shop.",
       instagram: "@petcare.exemplo",
       address: "Rua Exemplo, 123 — Centro — Sua Cidade",
-      hours: "Segunda a sábado, das 9h às 18h",
+      hours: "Segunda a sexta das 8h às 18 e sábado das 8h às 14h",
     },
 
     topBar: {
-      text: "Banho, tosa e atendimento com cuidado para o seu pet.",
+      text: "OFERTA da semana: Banho e tosa higiênica com 10% de desconto.",
     },
 
     hero: {
-      badge: "Atendimento com cuidado, segurança e organização",
-      title: "Um site bonito já faz o cliente confiar antes mesmo do WhatsApp.",
+      badge: "Atendimento com cuidado e segurança para o seu pet",
+      title: "Banho e tosa com carinho, higiene e atenção ao bem-estar do seu pet.",
       description:
-        "Estrutura pensada para pet shops que querem mostrar serviços, passar credibilidade e facilitar o agendamento de forma simples.",
+        "Ambiente organizado, equipe preparada e agendamento simples pelo WhatsApp. Tudo para garantir tranquilidade para você e conforto para o seu pet.",
       image:
         "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1400&q=80",
       imageTitle:
-        "Estrutura visual que transmite cuidado logo na primeira impressão.",
+        "Atendimento personalizado",
       imageText:
-        "O objetivo aqui não é só beleza. É ajudar o cliente a confiar e clicar.",
+        "",
     },
 
     stats: [
-      { value: "500+", label: "pets atendidos" },
-      { value: "4.9/5", label: "avaliação média" },
-      { value: "Seg–Sáb", label: "atendimento local" },
+      { value: "Atendimento local", label: "com horário marcado" },
+      { value: "Equipe cuidadosa", label: "experiência com pets" },
+      { value: "Contato rápido", label: "direto no whatsapp" },
     ],
+
+    servicesSection: {
+      badge: "Serviços",
+      title: "Banho, tosa e produtos para o cuidado do seu pet.",
+      text: "Atendimento pensado para facilitar o dia a dia do tutor e garantir o bem-estar do pet.",
+    },
 
     services: [
       {
         icon: Bath,
         title: "Banho e secagem",
-        text: "Higiene cuidadosa com produtos adequados e atenção ao conforto do pet.",
+        text: "Higiene completa com produtos adequados para cada tipo de pelagem.",
       },
       {
         icon: Scissors,
         title: "Tosa higiênica e completa",
-        text: "Acabamento limpo, seguro e adaptado ao perfil de cada animal.",
+        text: "Corte seguro e adaptado às necessidades do seu pet.",
       },
       {
         icon: Bone,
-        title: "Loja pet",
-        text: "Rações, acessórios e itens de higiene para a rotina do tutor.",
+        title: "Produtos para pets",
+        text: "Rações, acessórios e itens de higiene para o dia a dia.",
       },
       {
         icon: HeartPulse,
-        title: "Cuidado e confiança",
-        text: "Atendimento pensado para gerar tranquilidade desde a primeira visita.",
+        title: "Cuidado e bem-estar",
+        text: "Atendimento com atenção ao comportamento e conforto do animal.",
       },
     ],
 
     structure: {
-      title: "O cliente não compra só o serviço. Compra confiança.",
-      text: "Quando o site parece organizado, bonito e profissional, a chance de contato sobe. Isso é percepção. E percepção vende.",
+      title: "Cuidado com o pet começa com confiança..",
+      text: "Quando o tutor percebe organização, higiene e cuidado, a confiança vem naturalmente. Nosso objetivo é oferecer um atendimento seguro e tranquilo para você e seu pet.",
       highlights: [
-        "Horário marcado",
-        "Equipe preparada",
-        "Ambiente limpo",
-        "Contato rápido no WhatsApp",
+        "Ambiente limpo e organizado",
+        "Atendimento com horário marcado",
+        "Equipe competente e preparada",
+        "Contato rápido pelo WhatsApp",
       ],
       cards: [
         {
-          title: "Ambiente agradável",
-          text: "Design limpo melhora a percepção de higiene, organização e cuidado.",
-        },
-        {
-          title: "Contato direto",
-          text: "O cliente precisa chegar rápido no WhatsApp, sem fricção.",
+          title: "Ambiente preparado",
+          text: "Espaço organizado para garantir segurança e conforto..",
         },
         {
           title: "Agendamento simples",
-          text: "Menos barreira para contato significa mais chance de fechamento.",
+          text: "Marque o atendimento sem complicação pelo WhatsApp..",
         },
         {
-          title: "Mais credibilidade",
-          text: "Visual forte ajuda o negócio a parecer sério antes da conversa.",
+          title: "Equipe cuidadosa",
+          text: "Profissionais que entendem o comportamento dos pets.",
+        },
+        {
+          title: "Confiança no atendimento",
+          text: "Transparência e atenção em cada visita.",
         },
       ],
+    },
+
+    gallerySection: {
+      badge: "Galeria",
+      title: "Veja um pouco do nosso atendimento e da rotina do pet shop.",
+      text: "Imagens ajudam o cliente a perceber organização, cuidado e confiança.",
     },
 
     gallery: [
@@ -97,6 +109,12 @@ export const variants = {
       "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1200&q=80",
       "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=1200&q=80",
     ],
+
+    testimonialsSection: {
+      badge: "Depoimentos",
+      title: "O que nossos clientes dizem",
+      text: "Depoimentos simples e reais ajudam a transmitir confiança.",
+    },
 
     testimonials: [
       {
@@ -114,17 +132,17 @@ export const variants = {
     ],
 
     cta: {
-      badge: "Agendamento rápido",
-      title: "Um site bonito só funciona se fizer o cliente agir.",
-      text: "Estrutura boa, visual forte e botão de WhatsApp fácil de encontrar.",
+      badge: "Agendamento fácil e rápido",
+      title: "Agende o próximo banho ou tosa do seu pet.",
+      text: "Entre em contato pelo WhatsApp para tirar dúvidas e marcar o atendimento.",
     },
 
     contact: {
       title: "Informações da unidade",
-      text: "Esse bloco precisa passar sensação de negócio real, local e acessível.",
+      text: "Fácil estacionamento, ambiente climatizado.",
       mapTitle: "Mapa e localização",
       mapText:
-        "Para a demo, esse bloco já funciona visualmente. Depois você troca por mapa real ou embed do Google Maps.",
+        "Em excelente localização e fácil acesso",
     },
   },
 
@@ -135,7 +153,7 @@ export const variants = {
         "Olá! Quero saber mais sobre rações, acessórios e banho e tosa.",
       instagram: "@casaderacao.exemplo",
       address: "Rua Exemplo, 123 — Centro — Sua Cidade",
-      hours: "Segunda a sábado, das 8h às 18h30",
+      hours: "Segunda a sábado, das 8h às 18h",
     },
 
     topBar: {
@@ -144,22 +162,28 @@ export const variants = {
 
     hero: {
       badge: "Rações, acessórios e banho e tosa no mesmo lugar",
-      title: "Sua loja pet de bairro com praticidade, variedade e atendimento rápido.",
+      title: "Os melhores produtos e serviços para o seu pet estão aqui.",
       description:
-        "Um modelo ideal para casas de ração e lojas pet que querem mostrar produtos, serviços e facilitar o contato pelo WhatsApp.",
+        "Rações, acessórios, produtos de higiene e serviço de banho e tosa com atendimento rápido pelo WhatsApp.",
       image:
         "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1400&q=80",
       imageTitle:
-        "Estrutura simples e profissional para vender mais no atendimento local.",
+        "Atendimento personalizado",
       imageText:
-        "O foco aqui é mostrar confiança, conveniência e facilitar o contato rápido.",
+        "",
     },
 
     stats: [
-      { value: "Ração e acessórios", label: "para o dia a dia do pet" },
+      { value: "Rações e acessórios", label: "para o dia a dia do pet" },
       { value: "Banho e tosa", label: "com agendamento fácil" },
-      { value: "Atendimento rápido", label: "direto no WhatsApp" },
+      { value: "Atendimento rápido", label: "pelo WhatsApp" },
     ],
+
+    servicesSection: {
+      badge: "Produtos e serviços",
+      title: "Tudo para o cuidado do seu pet em um só lugar.",
+      text: "Rações, acessórios e serviço de banho e tosa com atendimento rápido.",
+    },
 
     services: [
       {
@@ -170,12 +194,12 @@ export const variants = {
       {
         icon: Package,
         title: "Acessórios e higiene",
-        text: "Itens úteis para o dia a dia do tutor em um só lugar.",
+        text: "Itens úteis para o cuidado diário do seu pet.",
       },
       {
         icon: Bath,
         title: "Banho e secagem",
-        text: "Atendimento com cuidado, organização e praticidade.",
+        text: "Higiene e cuidado para deixar seu pet limpo e confortável.",
       },
       {
         icon: Scissors,
@@ -185,32 +209,38 @@ export const variants = {
     ],
 
     structure: {
-      title: "Quem compra aqui quer praticidade, confiança e atendimento fácil.",
-      text: "Esse tipo de negócio vende conveniência local. O site precisa mostrar variedade, serviço e um caminho curto até o WhatsApp.",
+      title: "Praticidade e confiança para o tutor.",
+      text: "Aqui você encontra produtos essenciais e serviços para manter seu pet saudável e bem cuidado.",
       highlights: [
-        "Loja pet de bairro",
+        "Rações e acessórios",
         "Atendimento rápido no WhatsApp",
-        "Rações, acessórios e higiene",
+        "Produtos e serviços de qualidade",
         "Banho e tosa com agendamento",
       ],
       cards: [
         {
           title: "Variedade de produtos",
-          text: "A loja precisa mostrar que resolve o básico do dia a dia do tutor.",
+          text: "Rações, acessórios e ítens essenciais para o seu pet.",
         },
         {
           title: "Contato rápido",
-          text: "O cliente quer perguntar preço, disponibilidade e horário sem complicação.",
+          text: "Tire dúvidas sobre disponibilidade e preços diretamente pelo whatsapp",
         },
         {
           title: "Serviço agregado",
-          text: "Banho e tosa aumentam valor percebido e frequência de retorno.",
+          text: "Produtos e serviços que facilitam a vidad do tutor",
         },
         {
           title: "Presença local forte",
-          text: "Um site organizado faz a loja parecer mais séria e fácil de escolher.",
+          text: "Atendimento próximo e confiável para os amantes de pets.",
         },
       ],
+    },
+
+    gallerySection: {
+      badge: "Galeria",
+      title: "Veja um pouco do nosso atendimento e da rotina do pet shop.",
+      text: "Imagens ajudam o cliente a perceber organização, cuidado e confiança.",
     },
 
     gallery: [
@@ -220,6 +250,11 @@ export const variants = {
       "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=1200&q=80",
     ],
 
+    testimonialsSection: {
+      badge: "Depoimentos",
+      title: "Quem compra e agenda, volta",
+      text: "Comentários objetivos ajudam a mostrar praticidade, confiança e bom atendimento.",
+    },
     testimonials: [
       {
         name: "Fernanda M.",
@@ -236,9 +271,9 @@ export const variants = {
     ],
 
     cta: {
-      badge: "Contato rápido",
-      title: "Mostre o que sua loja vende e facilite o contato no WhatsApp.",
-      text: "Rações, acessórios, higiene e banho e tosa apresentados de forma simples, clara e comercial.",
+      badge: "Fale com a gente",
+      title: "Precisa de ração ou quer agendar banho e tosa?",
+      text: "Entre em contato pelo WhatsApp e veja disponibilidade de produtos e horários.",
     },
 
     contact: {

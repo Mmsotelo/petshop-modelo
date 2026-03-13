@@ -13,7 +13,7 @@ const fadeUp = {
 
 export default function Gallery() {
   const gallery = currentVariant.gallery;
-
+  const gallerySection = currentVariant.gallerySection;
   return (
     <section id="galeria" className="bg-emerald-50/50 py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -24,9 +24,9 @@ export default function Gallery() {
           viewport={{ once: true, amount: 0.2 }}
         >
           <SectionHeading
-            badge="Galeria"
-            title="Imagem boa vende mais do que texto demais."
-            text="Depois você troca por fotos reais do cliente. Para demo, o objetivo é mostrar um layout limpo e bem montado."
+            badge={gallerySection.badge}
+            title={gallerySection.title}
+            text={gallerySection.text}
             center
           />
         </motion.div>

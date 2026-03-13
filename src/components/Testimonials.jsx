@@ -14,7 +14,7 @@ const fadeUp = {
 
 export default function Testimonials() {
   const testimonials = currentVariant.testimonials;
-
+  const testimonialsSection = currentVariant.testimonialsSection;
   return (
     <section id="depoimentos" className="py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -25,9 +25,9 @@ export default function Testimonials() {
           viewport={{ once: true, amount: 0.2 }}
         >
           <SectionHeading
-            badge="Depoimentos"
-            title="Prova social simples, limpa e crível."
-            text="Você não precisa exagerar. Só precisa mostrar que outras pessoas confiaram."
+            badge={testimonialsSection.badge}
+            title={testimonialsSection.title}
+            text={testimonialsSection.text}
             center
           />
         </motion.div>
@@ -49,7 +49,9 @@ export default function Testimonials() {
                 ))}
               </div>
 
-              <p className="mt-5 leading-relaxed text-slate-600">“{item.text}”</p>
+              <p className="mt-5 leading-relaxed text-slate-600">
+                “{item.text}”
+              </p>
 
               <div className="mt-6 border-t border-slate-100 pt-4">
                 <p className="font-semibold text-slate-900">{item.name}</p>

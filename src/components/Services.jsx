@@ -13,7 +13,7 @@ const fadeUp = {
 
 export default function Services() {
   const services = currentVariant.services;
-
+  const servicesSection = currentVariant.servicesSection;
   return (
     <section id="servicos" className="py-20 md:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -24,9 +24,9 @@ export default function Services() {
           viewport={{ once: true, amount: 0.2 }}
         >
           <SectionHeading
-            badge="Serviços"
-            title="Modelo genérico para escalar e bom o suficiente para vender."
-            text="Uma base replicável para pet shops, banho e tosa e lojas de ração com serviço agregado."
+            badge={servicesSection.badge}
+            title={servicesSection.title}
+            text={servicesSection.text}
             width="max-w-5xl"
           />
         </motion.div>
