@@ -17,9 +17,9 @@ export const variants = {
     },
 
     topBar: {
-      text: "Banho, tosa e atendimento com cuidado para o seu pet.",      
+      text: "Banho, tosa e atendimento com cuidado para o seu pet.",
     },
-    
+
     hero: {
       badge: "Atendimento com cuidado, segurança e organização",
       title: "Um site bonito já faz o cliente confiar antes mesmo do WhatsApp.",
@@ -140,7 +140,6 @@ export const variants = {
 
     topBar: {
       text: "Rações, acessórios e banho e tosa com atendimento rápido no WhatsApp.",
-      button: "Pedir informações",
     },
 
     hero: {
